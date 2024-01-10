@@ -7,4 +7,4 @@ When user first loads the site a Login Page appears
 
 ## Create an Organization
 When a user desires to create an organization, they will click on the "Create an Organization" tab and be greeted by the following page:
-
+![CreateOrg](https://github.com/Mason19Kelley/Surge/assets/80844652/11e6979b-b482-40b2-9294-9f077a40cf2a)
