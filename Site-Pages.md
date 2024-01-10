@@ -4,3 +4,7 @@ If a user navigates to a route that doesn't exist, they will go to this page.
 
 When user first loads the site a Login Page appears
 ![LoginPage](https://github.com/Mason19Kelley/Surge/assets/57639784/a2b8c693-02e4-41d0-a499-585b6028b056)
+
+## Create an Organization
+When a user desires to create an organization, they will click on the "Create an Organization" tab and be greeted by the following page:
+
