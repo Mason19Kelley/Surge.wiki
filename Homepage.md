@@ -14,5 +14,4 @@ This is the next page on the Homepage, and can he be reached by clicking on the 
 This is the third option on the Homepage sidebar, and here the user can change various options about their account. (as of 1/11/24 these inputs do not save this information into the database)
 
 ### Logout
-This is the final option on the Homepage sidebar, and here the user can log out of the home page and be redirected back to the Login Page. (As of 1/11/24 This has not been implemented)
-
+This is the final option on the Homepage sidebar, and here the user can log out of the home page and be redirected back to the Login Page.
