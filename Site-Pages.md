@@ -7,12 +7,14 @@ When user first loads the site a Login Page appears
 ![LoginPage](https://github.com/Mason19Kelley/Surge/assets/57639784/a2b8c693-02e4-41d0-a499-585b6028b056)
 
 ## Create an Organization
-When a user desires to create an organization, they will click on the "Create an Organization" tab and be greeted by the following page:
-![CreateOrg](https://github.com/Mason19Kelley/Surge/assets/80844652/11e6979b-b482-40b2-9294-9f077a40cf2a)
+When a user desires to create an organization, they will click on the "Register" text on the Login Page and be greeted by the following page:
+![image](https://github.com/Mason19Kelley/Surge/assets/80844652/f2a8f34d-87ed-4c59-8805-ff61f7450400)
 
 ## Dashboard
 Users who log in will be redirected to this Dashboard Page. Here the user can navigate to the courses and account page:
 ![Dashboard](https://github.com/Mason19Kelley/Surge/assets/99522880/12eb6842-f57f-42fd-97f5-e30c3d570228)
+
+
 
 ## Account Page
 When selecting the Account tab on the sidebar, users will be directed to the Account Settings page, where they can put in information and save it at any time:
