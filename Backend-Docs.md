@@ -5,7 +5,9 @@ Our backend is built on NestJS with a Postgres database. The interaction between
 The Auth Module handles user logins and authentication as well as reset password functionality
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/dc19ab7d-f1a4-4915-ad17-d68b3d9fd04f)
 
-Authentication is done through [Passport](https://docs.nestjs.com/recipes/passport), an express library for authenticaition. The logic 
+Authentication is done through [Passport](https://docs.nestjs.com/recipes/passport), an express library for authentication. All of the logic for authentication is through passport, we just have to take the login information and compare to the database information.
+
+Reset password also uses this module to compare user info to the db and see if it's a valid request. The email with the reset password link is created in the reset password function and the actual email is sent by the postmark module.
 
 ### CreateOrg Module
 The CreateOrg Module handles creation of Organizations and the Systems Admin.
