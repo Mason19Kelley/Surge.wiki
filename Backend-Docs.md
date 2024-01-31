@@ -11,36 +11,44 @@ Reset password also uses this module to compare user info to the db and see if i
 
 ### CreateOrg Module
 The CreateOrg Module handles creation of Organizations and the Systems Admin.
+
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/e79adf5e-404f-4f82-8e30-f950ff241f5a)
 
 ### LoginLogs Module
 The LoginLogs Module logs users' login attempts.
+
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/d9528577-452b-417f-9d7c-d1d8658313f6)
 
 ### Organization Module
 The Organization Module handle the Org Entity as well as changing Org settings.
+
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/7a91ef4b-a0e6-4ea2-9b7b-4b62865513a1)
 
 ### Postmark Module
 The Postmark Module connects to Postmark to allow password reset emails to be sent.
+
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/425b7b1c-efe7-420a-a97a-73c88c0bae21)
 
 ### Roles Module
 The Roles Module handles the Role entity as well as grabbing roles for users.
+
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/3ba24035-2433-4527-bffd-df967cef28b3)
 
 ### Seed Module
 The Seed Module puts data into the database when empty, this helps with development because we don't have to create that data ourselves.
+
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/bf6b7c6d-52b7-4e7f-a2b7-0f501f928987)
 
 ### User Module
 The User Module handles the User entity, as well as grabbing users and updating them from the admin page.
+
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/6dfd0494-6f71-40d1-9943-b6cc7bc57388)
 
 
 ## App Config
 Our app config is done through the app.module.ts file and main.ts file.
 Most of the stuff here is standard for NestJS, just customized to our server.
+
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/eb63e961-3268-4010-95e2-9f5170adf5b4)
 
 The main part of this is the TypeORM connection with our credentials.
