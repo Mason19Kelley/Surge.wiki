@@ -24,4 +24,9 @@ When selecting the Account tab on the sidebar, users will be directed to the Acc
 When a user forgets/wants to reset their password, the "Forget Password?" button can be selected to bring the user to the following page:
 ![image](https://github.com/Mason19Kelley/Surge/assets/80844652/9857d6ac-1f6e-4ac6-8bed-1d1d8c748ff0)
 
+## Admin Page
+Blah
+![image](https://github.com/Mason19Kelley/Surge/assets/80844652/e395770e-5631-4b0a-be18-e46e250fb9b7)
+
+
 
