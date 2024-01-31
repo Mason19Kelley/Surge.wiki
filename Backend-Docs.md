@@ -4,6 +4,7 @@ Our backend is built on NestJS with a Postgres database. The interaction between
 ### Auth Module
 The Auth Module handles user logins and authentication as well as reset password functionality
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/dc19ab7d-f1a4-4915-ad17-d68b3d9fd04f)
+
 Authentication is done through [Passport](https://docs.nestjs.com/recipes/passport), an express library for authenticaition. The logic 
 
 ### CreateOrg Module
