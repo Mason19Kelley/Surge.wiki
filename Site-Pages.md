@@ -25,7 +25,7 @@ When a user forgets/wants to reset their password, the "Forget Password?" button
 ![image](https://github.com/Mason19Kelley/Surge/assets/80844652/9857d6ac-1f6e-4ac6-8bed-1d1d8c748ff0)
 
 ## Admin Page
-Blah
+When a user selects the "Admin" tab on the sidebar, the user will be directed to the following administrator page:
 ![image](https://github.com/Mason19Kelley/Surge/assets/80844652/e395770e-5631-4b0a-be18-e46e250fb9b7)
 
 
