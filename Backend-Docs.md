@@ -55,8 +55,11 @@ The main part of this is the TypeORM connection with our credentials.
 
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/522a30df-8c1c-4309-b114-339132262743)
 
-Here, we setup Cors, Swagger, and cookies.
+Here, we set up Cors, Swagger, and cookies.
 
 ## Deployment
 
+Our deployment is done through Docker Compose on a Google Cloud VM.
+
+In our root directory, we have a docker compose file which sets up the proxy, server, and db images.
 
