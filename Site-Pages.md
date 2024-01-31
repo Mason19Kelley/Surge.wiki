@@ -20,3 +20,8 @@ Users who log in will be redirected to this Dashboard Page. Here the user can na
 When selecting the Account tab on the sidebar, users will be directed to the Account Settings page, where they can put in information and save it at any time:
 ![AccountPage](https://github.com/Mason19Kelley/Surge/assets/99522880/b3013057-1291-4ed5-83fb-aa9164e8f7ff)
 
+## Reset Password
+Insert Text Here
+![image](https://github.com/Mason19Kelley/Surge/assets/80844652/9857d6ac-1f6e-4ac6-8bed-1d1d8c748ff0)
+
+
