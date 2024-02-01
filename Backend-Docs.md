@@ -50,10 +50,14 @@ The Seed Module puts data into the database when empty, this helps with developm
 
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/bf6b7c6d-52b7-4e7f-a2b7-0f501f928987)
 
+The Seed service has a single function that calls user, org, and role services to insert sample data into the db on server launch.
+
 ### User Module
 The User Module handles the User entity, as well as grabbing users and updating them from the admin page.
 
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/6dfd0494-6f71-40d1-9943-b6cc7bc57388)
+
+The service here does a lot of CRUD as well as being able to search for users.
 
 
 ## App Config
@@ -72,5 +76,7 @@ Here, we set up Cors, Swagger, and cookies.
 
 Our deployment is done through Docker Compose on a Google Cloud VM.
 
-In our root directory, we have a docker compose file which sets up the proxy, server, and db images.
+In our root directory, we have a docker compose file which sets up the proxy, server, and db docker images.
 
+
+As of now, we have to manually remote into the VM to build and run the docker containers.
