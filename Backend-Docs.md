@@ -12,20 +12,29 @@ Reset password also uses this module to compare user info to the db and see if i
 ### CreateOrg Module
 The CreateOrg Module handles creation of Organizations and the Systems Admin.
 
+
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/e79adf5e-404f-4f82-8e30-f950ff241f5a)
+
+The CreateOrg service uses the user and org service listed below to perform the database operations of creating an organization.
 
 ### LoginLogs Module
 The LoginLogs Module logs users' login attempts.
 
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/d9528577-452b-417f-9d7c-d1d8658313f6)
 
+This is a service that is used in auth login endpoint to insert login attempt logs.
+
 ### Organization Module
 The Organization Module handle the Org Entity as well as changing Org settings.
 
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/7a91ef4b-a0e6-4ea2-9b7b-4b62865513a1)
 
+The service here as well as a few endpoints do basic CRUD on Organizations
+
 ### Postmark Module
 The Postmark Module connects to Postmark to allow password reset emails to be sent.
+
+The smallest of our modules, the postmark service has a single function that interacts with the postmark api to send emails.
 
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/425b7b1c-efe7-420a-a97a-73c88c0bae21)
 
@@ -33,6 +42,8 @@ The Postmark Module connects to Postmark to allow password reset emails to be se
 The Roles Module handles the Role entity as well as grabbing roles for users.
 
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/3ba24035-2433-4527-bffd-df967cef28b3)
+
+The service here mostly is used for returning the role assigned to a user.
 
 ### Seed Module
 The Seed Module puts data into the database when empty, this helps with development because we don't have to create that data ourselves.
