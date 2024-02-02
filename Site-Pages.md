@@ -12,8 +12,11 @@ When a user desires to create an organization, they will click on the "Register"
 
 ## Dashboard
 Users who log in will be redirected to this Dashboard Page. Here the user can navigate to the courses and account page:
-![Dashboard](https://github.com/Mason19Kelley/Surge/assets/99522880/12eb6842-f57f-42fd-97f5-e30c3d570228)
+![Dashboard](https://github.com/Mason19Kelley/Surge/assets/99522880/1308029b-fc6e-453d-a39b-a7995312c06f)
 
+## Courses
+When selecting the Courses tab on the sidebar, users will be directed to the Courses Dashboard, where they can view all of the courses they are enrolled in:
+![Courses](https://github.com/Mason19Kelley/Surge/assets/99522880/1ba61f47-cb56-48b7-ba06-fabe0653e7d9)
 
 
 ## Account Page
