@@ -59,6 +59,18 @@ The User Module handles the User entity, as well as grabbing users and updating 
 
 The service here does a lot of CRUD as well as being able to search for users.
 
+### Storage Module
+The Storage module handles interactions with GCP storage buckets such as creating and pulling files.
+![image](https://github.com/Mason19Kelley/Surge/assets/71235579/1ea929c8-d5d1-4ad3-890d-2ea5c47928cb)
+It uses credentials stored in the .env file to make the connection.
+
+
+### File Module
+The file module doesn't contain any business logic right now. It is used for endpoints to handle file uploads and downloads. It uses the storage module do this.
+![image](https://github.com/Mason19Kelley/Surge/assets/71235579/2ea0381d-5bd8-4127-afc1-6acbcb461554)
+ 
+
+
 
 ## App Config
 Our app config is done through the app.module.ts file and main.ts file.
