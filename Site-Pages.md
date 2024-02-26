@@ -31,5 +31,7 @@ When a user forgets/wants to reset their password, the "Forget Password?" button
 When a user selects the "Admin" tab on the sidebar, the user will be directed to the following administrator page:
 ![image](https://github.com/Mason19Kelley/Surge/assets/80844652/e395770e-5631-4b0a-be18-e46e250fb9b7)
 
-
+## Course Module Page
+When a user is taking a course, modules will be provided by the system administrator. An example of the course module page can be seen below. Content is dependent on parameters set by the system administrator. 
+![image](https://github.com/Mason19Kelley/Surge/assets/80844652/57ab26b1-ec31-4cf2-a398-1c1ed3d8f2d2)
 
