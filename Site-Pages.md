@@ -35,3 +35,7 @@ When a user selects the "Admin" tab on the sidebar, the user will be directed to
 When a user is taking a course, modules will be provided by the system administrator. An example of the course module page can be seen below. Content is dependent on parameters set by the system administrator. 
 ![image](https://github.com/Mason19Kelley/Surge/assets/80844652/57ab26b1-ec31-4cf2-a398-1c1ed3d8f2d2)
 
+An example of a quiz in a course's module can be observed below:
+![image](https://github.com/Mason19Kelley/Surge/assets/80844652/fcb35325-746a-47e9-9cda-b4be4235a91f)
+
+
