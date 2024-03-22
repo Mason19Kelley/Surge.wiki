@@ -58,19 +58,21 @@ This page allows for the creation of modules and the addition of media, such as 
 Clicking the pencil icon next to the course name allows the user to edit the Course Name as well as the Instructor name
 ![image](https://github.com/Mason19Kelley/Surge/assets/57639784/fbc0469e-a4e3-4958-9e6f-edef25addaf9)
 
-### Add User To Course
+#### Add User To Course
 Clicking the avatar icon next to the course name allows the user to add users to the specific course.
 ![image](https://github.com/Mason19Kelley/Surge/assets/57639784/5403ee98-ea9c-45d7-a3e7-fff2c6d455b8)
 
-### Edit Module Information
+#### Edit Module Information
 Clicking the pencil icon next to the module name allows the user to edit the Module name of that module
 ![image](https://github.com/Mason19Kelley/Surge/assets/57639784/2624a4a6-9c30-4542-b234-1966eb08e004)
 
-### Add Content
+#### Add Content
 Clicking the plus icon next to the module name allows the user to select between Quiz or Media to add to the module, these buttons once clicked will take the user to a new page to either create a quiz or add media (PDF, video, text document, etc)
 ![image](https://github.com/Mason19Kelley/Surge/assets/57639784/fed30b44-39d8-4ee2-ac6d-3ee26ed1327b)
 
-
+### Add Media
+This page allows the user to add media to a specific module.
+![image](https://github.com/Mason19Kelley/Surge/assets/57639784/f9d3cca9-a103-4cc5-8b1d-6c77dce3c7ca)
 
 
 
