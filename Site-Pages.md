@@ -42,8 +42,13 @@ An example of a quiz in a course's module can be observed below:
 
 
 ## Course Management Page
-This page allows System Admins to create new courses. On each course the user has the ability to delete or edit the course.
+This page allows System Admins to create new courses. On each course, the user has the ability to delete or edit the course.
 ![image](https://github.com/Mason19Kelley/Surge/assets/57639784/19871e52-70f6-4eea-933d-49619d0cbe71)
 
-[Link Text](#Test)
+### Editing Courses
+This page will allow System Admins and Administrators to edit course content and add users to the course. 
+This pages allows for the creation of modules and the addition of media, such as videos, pdfs, text files, etc. as well as the creation of quizzes.
+![image](https://github.com/Mason19Kelley/Surge/assets/57639784/0b04c43e-799d-4f47-bb0a-cdfd30061d83)
+
+
 
