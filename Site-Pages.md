@@ -45,5 +45,6 @@ An example of a quiz in a course's module can be observed below:
 This page allows System Admins to create new courses. On each course the user has the ability to delete or edit the course.
 ![image](https://github.com/Mason19Kelley/Surge/assets/57639784/19871e52-70f6-4eea-933d-49619d0cbe71)
 
+<ul></ul>
 
 
