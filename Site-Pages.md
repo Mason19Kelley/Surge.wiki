@@ -42,13 +42,20 @@ An example of a quiz in a course's module can be observed below:
 
 
 ## Course Management Page
-This page allows System Admins to create new courses. On each course, the user has the ability to delete or edit the course.
+This page allows System Admins to create new courses. On each course, the user can delete or edit the course.
 ![image](https://github.com/Mason19Kelley/Surge/assets/57639784/19871e52-70f6-4eea-933d-49619d0cbe71)
 
 ### Editing Courses
 This page will allow System Admins and Administrators to edit course content and add users to the course. 
-This pages allows for the creation of modules and the addition of media, such as videos, pdfs, text files, etc. as well as the creation of quizzes.
-![image](https://github.com/Mason19Kelley/Surge/assets/57639784/0b04c43e-799d-4f47-bb0a-cdfd30061d83)
+This page allows for the creation of modules and the addition of media, such as videos, PDFs, text files, etc. as well as the creation of quizzes.
+- The three buttons next to the course name are Edit Course Information indicated by the pencil icon, Add User indicated by the avatar icon, and Add Module indicated by the plus icon.
+- The three buttons next to each module are Edit Module Information indicated by the pencil icon, Add Module indicated by the plus icon, and Delete Module indicated by the trash can icon.
+- The two buttons next to each piece of content are Edit Content indicated by the pencil icon, and Delete Content indicated by the trash can icon.
+![image](https://github.com/Mason19Kelley/Surge/assets/57639784/81a9a33b-fb54-4fe7-be00-ba413d4b5ef4)
+
+#### Editing Course Information
+Clicking the pencil icon next to the course name allows the user to edit the Course Name as well as the Instructor name
+![image](https://github.com/Mason19Kelley/Surge/assets/57639784/29dac85f-6fe2-4909-9e97-96adf38c2e6f)
 
 
 
