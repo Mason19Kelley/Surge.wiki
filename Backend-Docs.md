@@ -92,3 +92,5 @@ In our root directory, we have a docker compose file which sets up the proxy, se
 
 
 As of now, we have to manually remote into the VM to build and run the docker containers.
+
+HTTPS and DNS has been setup for our site. We used Google Cloud Load Balancer with a Google SSL certificate to redirect HTTPS traffic to our vm. DNS has been applied to the IP address of the load balancer. Our domain is electron-surge.com
