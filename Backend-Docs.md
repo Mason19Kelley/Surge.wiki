@@ -69,7 +69,10 @@ It uses credentials stored in the .env file to make the connection.
 The file module doesn't contain any business logic right now. It is used for endpoints to handle file uploads and downloads. It uses the storage module do this.
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/2ea0381d-5bd8-4127-afc1-6acbcb461554)
  
+### Courses Module
+The courses module handles everything that has something to do with handling courses. Some things require the Users module.
 
+![image](https://github.com/Mason19Kelley/Surge/assets/99522880/bec9ac5d-9fba-4047-8c23-010ecd463f4b)
 
 
 ## App Config
@@ -83,6 +86,7 @@ The main part of this is the TypeORM connection with our credentials.
 ![image](https://github.com/Mason19Kelley/Surge/assets/71235579/522a30df-8c1c-4309-b114-339132262743)
 
 Here, we set up Cors, Swagger, and cookies.
+
 
 ## Deployment
 
