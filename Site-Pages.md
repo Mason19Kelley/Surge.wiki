@@ -51,11 +51,28 @@ This page allows for the creation of modules and the addition of media, such as 
 - The three buttons next to the course name are Edit Course Information indicated by the pencil icon, Add User indicated by the avatar icon, and Add Module indicated by the plus icon.
 - The three buttons next to each module are Edit Module Information indicated by the pencil icon, Add Module indicated by the plus icon, and Delete Module indicated by the trash can icon.
 - The two buttons next to each piece of content are Edit Content indicated by the pencil icon, and Delete Content indicated by the trash can icon.
+
 ![image](https://github.com/Mason19Kelley/Surge/assets/57639784/81a9a33b-fb54-4fe7-be00-ba413d4b5ef4)
 
 #### Editing Course Information
 Clicking the pencil icon next to the course name allows the user to edit the Course Name as well as the Instructor name
-![image](https://github.com/Mason19Kelley/Surge/assets/57639784/29dac85f-6fe2-4909-9e97-96adf38c2e6f)
+![image](https://github.com/Mason19Kelley/Surge/assets/57639784/fbc0469e-a4e3-4958-9e6f-edef25addaf9)
+
+### Add User To Course
+Clicking the avatar icon next to the course name allows the user to add users to the specific course.
+![image](https://github.com/Mason19Kelley/Surge/assets/57639784/5403ee98-ea9c-45d7-a3e7-fff2c6d455b8)
+
+### Edit Module Information
+Clicking the pencil icon next to the module name allows the user to edit the Module name of that module
+![image](https://github.com/Mason19Kelley/Surge/assets/57639784/2624a4a6-9c30-4542-b234-1966eb08e004)
+
+### Add Content
+Clicking the plus icon next to the module name allows the user to select between Quiz or Media to add to the module, these buttons once clicked will take the user to a new page to either create a quiz or add media (PDF, video, text document, etc)
+![image](https://github.com/Mason19Kelley/Surge/assets/57639784/fed30b44-39d8-4ee2-ac6d-3ee26ed1327b)
+
+
+
+
 
 
 
