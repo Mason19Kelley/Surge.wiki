@@ -12,12 +12,12 @@ When a user desires to create an organization, they will click on the "Register"
 
 ## Dashboard
 Users who log in will be redirected to this Dashboard Page. Here the user can navigate to the courses and account page:
-![Dashboard](https://github.com/Mason19Kelley/Surge/assets/99522880/1308029b-fc6e-453d-a39b-a7995312c06f)
+![Dashboard](https://github.com/Mason19Kelley/Surge/assets/99522880/642814e4-03e4-48bc-8bd9-c9575fb5ed7e)
 
-## Courses
+
+## Course Dashboard
 When selecting the Courses tab on the sidebar, users will be directed to the Courses Dashboard, where they can view all of the courses they are enrolled in:
-![Courses](https://github.com/Mason19Kelley/Surge/assets/99522880/1ba61f47-cb56-48b7-ba06-fabe0653e7d9)
-
+![Course Dashboard](https://github.com/Mason19Kelley/Surge/assets/99522880/055190aa-b682-47e4-848a-ceb44746c6bf)
 
 ## Account Page
 When selecting the Account tab on the sidebar, users will be directed to the Account Settings page, where they can put in information and save it at any time:
@@ -74,6 +74,9 @@ Clicking the plus icon next to the module name allows the user to select between
 This page allows the user to add media to a specific module.
 ![image](https://github.com/Mason19Kelley/Surge/assets/57639784/f9d3cca9-a103-4cc5-8b1d-6c77dce3c7ca)
 
+## Course Page
+When you select a course card on either the **Dashboard** or the **Course Dashboard** it will take you to the course page for the corresponding course. This page displays all of the content reflected from the course management page. 
+![Course Page](https://github.com/Mason19Kelley/Surge/assets/99522880/5d75c10a-f2cd-401f-9751-18f21ff3afab)
 
 
 
