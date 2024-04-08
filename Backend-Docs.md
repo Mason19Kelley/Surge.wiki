@@ -74,6 +74,10 @@ The courses module handles everything that has something to do with handling cou
 
 ![image](https://github.com/Mason19Kelley/Surge/assets/99522880/bec9ac5d-9fba-4047-8c23-010ecd463f4b)
 
+### Quiz Module
+The quiz module handles the creation and pulling of quiz questions for our modules. We have a quiz table that stores the question with metadata.
+![image](https://github.com/Mason19Kelley/Surge/assets/71235579/b1364cdb-aafb-474b-ba16-0c01c87202e8)
+
 
 ## App Config
 Our app config is done through the app.module.ts file and main.ts file.
