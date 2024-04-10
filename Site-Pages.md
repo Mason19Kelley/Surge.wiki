@@ -70,9 +70,23 @@ Clicking the pencil icon next to the module name allows the user to edit the Mod
 Clicking the plus icon next to the module name allows the user to select between Quiz or Media to add to the module, these buttons once clicked will take the user to a new page to either create a quiz or add media (PDF, video, text document, etc)
 ![image](https://github.com/Mason19Kelley/Surge/assets/57639784/fed30b44-39d8-4ee2-ac6d-3ee26ed1327b)
 
-### Add Media
+### Create Media
 This page allows the user to add media to a specific module.
 ![image](https://github.com/Mason19Kelley/Surge/assets/57639784/f9d3cca9-a103-4cc5-8b1d-6c77dce3c7ca)
+
+### Edit Media
+This page allows the user to go in and delete the media within the module.
+![image](https://github.com/Mason19Kelley/Surge/assets/57639784/cb469496-9640-451d-b655-52106a776bf1)
+
+### Create Quiz
+This page allows the user to create a quiz and add questions. 
+![image](https://github.com/Mason19Kelley/Surge/assets/57639784/59cab6b3-bd10-421d-9e49-1f820abc1989)
+
+### Edit Quiz
+This page allows the user to go in and edit already existing quizzes by adding or deleting questions and changing input.
+![image](https://github.com/Mason19Kelley/Surge/assets/57639784/3f4fd11f-4619-44db-a9fc-8e86a2f08268)
+
+
 
 ## Course Page
 When you select a course card on either the **Dashboard** or the **Course Dashboard** it will take you to the course page for the corresponding course. This page displays all of the content reflected from the course management page. 
